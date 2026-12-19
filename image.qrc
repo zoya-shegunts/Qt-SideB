@@ -1,0 +1,25 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>lonerism.jpeg</file>
+        <file>reason_ver1.jpg</file>
+        <file>reason_ver2.jpg</file>
+        <file>reason_ver3.jpg</file>
+        <file>reason_ver4.jpg</file>
+        <file>youth_youth.jpg</file>
+        <file>youth_goodbye_youth.jpg</file>
+        <file>youth_the_2nd_journey.jpg</file>
+        <file>whiplash_lp.jpg</file>
+        <file>archive1_main_ver.jpg</file>
+        <file>greengreen_vinyl.jpg</file>
+        <file>COTL_scene1.jpg</file>
+        <file>COTL_scene3.jpg</file>
+        <file>tame_impala_currents.jpeg</file>
+        <file>tame_impala_deadbeat.jpeg</file>
+        <file>StealThisAlbum.png</file>
+        <file>Mezmerize.jpeg</file>
+        <file>rubber_soul_special_edition_standard_lp.jpg</file>
+        <file>rubber_soul_special_edition_standard_cd.jpg</file>
+        <file>SideB_intro.gif</file>
+        <file>thenbhd-iloveyou.jpg</file>
+    </qresource>
+</RCC>
