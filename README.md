@@ -27,16 +27,16 @@ The application's color palette is inspired by Tame Impala's *Currents* album ar
 ## Screenshots
 
 ### Explore
-![Explore Page](Screenshots/explore.png)
+![Explore Page](Screenshots:explore.png)
 
 ### Favorites
-![Album Details](Screenshots/faavorites.png)
+![Album Details](Screenshots:faavorites.png)
 
 ### Search
-![Wishlist](Screenshots/search.png)
+![Wishlist](Screenshots:search.png)
 
 ### Settings
-![Settings](Screenshots/settings.png)
+![Settings](Screenshots:settings.png)
 
 ## Author
 
